@@ -1,0 +1,26 @@
+[
+    {
+        "id": "5745006f-de2b-4598-9dcb-7ce00c153823",
+        "source": "Job",
+        "amount": 12000.0,
+        "date": "2025-11-21 12:19:05"
+    },
+    {
+        "id": "805993bb-7e8d-4845-8807-741637ab9d83",
+        "source": "Greep Delivery",
+        "amount": 8000.0,
+        "date": "2025-11-21 12:19:20"
+    },
+    {
+        "id": "c6aa9cbf-399e-41b6-8544-51804d7e918a",
+        "source": "Netora",
+        "amount": 5000.0,
+        "date": "2025-11-21 12:19:40"
+    },
+    {
+        "id": "e85bcb92-b46a-4dfd-a90d-081b0790d27c",
+        "source": "Family Support",
+        "amount": 25000.0,
+        "date": "2025-11-21 12:20:15"
+    }
+]
